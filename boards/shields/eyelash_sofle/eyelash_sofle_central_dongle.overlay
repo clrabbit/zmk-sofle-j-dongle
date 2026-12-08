@@ -57,3 +57,17 @@
         prechargep = <0x22>;
 	};
 };
+
+
+/* Second USB serial port: switch USB/Bluetooth output from the PC (src/output_serial.c). */
+/ {
+    chosen {
+        zmk,output-uart = &output_uart;
+    };
+};
+
+&zephyr_udc0 {
+    output_uart: output_uart {
+        compatible = "zephyr,cdc-acm-uart";
+    };
+};

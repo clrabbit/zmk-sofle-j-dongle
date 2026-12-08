@@ -1,0 +1,4 @@
+config OUTPUT_SERIAL
+    bool "Switch USB/Bluetooth output over a second USB serial port"
+    select SERIAL
+    select UART_INTERRUPT_DRIVEN
